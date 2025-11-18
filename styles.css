@@ -715,17 +715,79 @@ footer{
 @media(max-width:500px) {
     .cat{
         flex-direction: column;
+        padding-top: 20px;
     }
     .ligt{
+        font-size: 1.3rem;
+    }
+    .ligt h2{
         font-size: 1.3rem;
     }
     .rig{
         font-size: 1.3rem;
     }
-    .ligt i{
-        display: none;
-    }
     .back{
         padding: 0 4vw;
+    }
+    .book{
+        flex-direction: column;
+        padding-left: 30px;
+        padding-bottom: 10px;
+    }
+    .book ul{
+        font-size: 1.3rem;
+    }
+    .pan{
+        flex-direction: column;
+        padding-left: 30px;
+        padding-bottom: 10px;
+    }
+    .pan ul{
+        font-size: 1.3rem;
+    }
+    .mine{
+        flex-direction: column;
+        padding-left: 30px;
+        padding-bottom: 10px;
+    }
+    .mine ul{
+        font-size: 1.3rem;
+    }
+    .here h2{
+        font-size: 2rem;
+    }
+    .here p{
+        font-size: 1.4rem;
+    }
+    .feel ul{
+        font-size: 1.3rem;
+    }
+    .win p{
+        font-size: 1.4rem;
+    }
+    .container{
+        padding: 0;
+        width: 100%;
+    }
+    .con{
+        padding: 0;
+        width: 100%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .mockup img{
+        padding: 1rem;
+    }
+    .mock img{
+        padding: 1rem;
+    }
+    .one{
+        padding: 1rem;
+    }
+    .much{
+        padding: 2rem;
+    }
+    .nyash p{
+        font-size: 1.3rem;
     }
 }
